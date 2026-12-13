@@ -1,0 +1,15 @@
+/* Shared style for About, Contact and Privacy pages. Matches the jokes page. */
+:root { --desktop:#0b7a75; --window:#c3c7cb; --light:#fff; --dark:#6b6f73; --titlebar:#1a3f8f; --titlebar-end:#5a8fdc; --text:#111; }
+* { box-sizing: border-box; }
+body { margin:0; padding:24px 16px 48px; background:var(--desktop); color:var(--text); font-family:Tahoma,Verdana,"Segoe UI",sans-serif; font-size:15px; line-height:1.55; }
+main { max-width:720px; margin:0 auto; }
+nav { margin-bottom:16px; color:#e8fffd; }
+nav a, footer a { color:#fff; }
+.win { background:var(--window); border:2px solid; border-color:var(--light) #000 #000 var(--light); box-shadow:4px 4px 0 rgba(0,0,0,.35); }
+.title { margin:2px; padding:3px 6px; color:#fff; font-weight:700; font-size:.9rem; background:linear-gradient(90deg,var(--titlebar),var(--titlebar-end)); }
+.title h1 { margin:0; font-size:inherit; }
+.content { padding:16px 18px 20px; }
+.content h2 { font-size:1.05rem; margin:20px 0 6px; }
+.content p, .content ul { margin:0 0 10px; }
+a { color:#0b2a9a; }
+footer { margin-top:20px; color:#d6f5f2; font-size:.85rem; }
